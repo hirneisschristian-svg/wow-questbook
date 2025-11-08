@@ -1,0 +1,11 @@
+## Interface: 11505
+## Title: Questbook
+## Notes: Minimap button + Quest completion browser
+## Author: You + GPT-5
+## Version: 0.1
+## SavedVariables: QuestbookHistory
+
+Questbook.lua
+MinimapButton.lua
+UIFrame.lua
+QuestDB.lua
